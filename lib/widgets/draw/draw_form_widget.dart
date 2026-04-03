@@ -62,7 +62,7 @@ class _DrawFormWidgetState extends State<DrawFormWidget> {
               selectedOption: selectedOption,
             ),
             const SizedBox(height: 24),
-            Text(
+            const Text(
               'Clique em em sortear para ver quem é seu amigo secreto!',
               style: AppFontStyles.body,
               textAlign: TextAlign.center,

@@ -1,47 +1,53 @@
 import 'package:flutter/material.dart';
 import 'package:secrete_friend_drawer/layout/colors.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 class AppFontStyles {
-  static final h1 = GoogleFonts.poppins(
+  static const TextStyle h1 = TextStyle(
     color: AppColors.textColor,
     fontSize: 32,
     fontWeight: FontWeight.w600,
+    fontFamily: 'Poppins',
   );
 
-  static final h2 = GoogleFonts.poppins(
+  static const TextStyle h2 = TextStyle(
     color: AppColors.textColor,
     fontSize: 25,
     fontWeight: FontWeight.w400,
+    fontFamily: 'Poppins',
   );
 
-  static final h3 = GoogleFonts.poppins(
+  static const TextStyle h3 = TextStyle(
     color: AppColors.textColor,
     fontSize: 20,
     fontWeight: FontWeight.w400,
+    fontFamily: 'Poppins',
   );
 
-  static final h3SemiBold = GoogleFonts.poppins(
+  static const TextStyle h3SemiBold = TextStyle(
     color: AppColors.textColor,
     fontSize: 20,
     fontWeight: FontWeight.w600,
+    fontFamily: 'Poppins',
   );
 
-  static final body = GoogleFonts.poppins(
+  static const TextStyle body = TextStyle(
     color: AppColors.textColor,
     fontSize: 16,
     fontWeight: FontWeight.w400,
+    fontFamily: 'Poppins',
   );
 
-  static final bodyBold = GoogleFonts.poppins(
+  static const TextStyle bodyBold = TextStyle(
     color: AppColors.textColor,
     fontSize: 16,
     fontWeight: FontWeight.w600,
+    fontFamily: 'Poppins',
   );
 
-  static final bodySmall = GoogleFonts.poppins(
+  static const TextStyle bodySmall = TextStyle(
     color: AppColors.textColor,
     fontSize: 14,
     fontWeight: FontWeight.w400,
+    fontFamily: 'Poppins',
   );
 }

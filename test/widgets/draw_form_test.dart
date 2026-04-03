@@ -1,9 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'package:secrete_friend_drawer/widgets/draw/draw_form_widget.dart';
 import 'package:secrete_friend_drawer/widgets/dropdown_input_widget.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  setUpAll(() {
+    GoogleFonts.config.allowRuntimeFetching = false;
+  });
+
   group('DrawFormWidget', () {
     testWidgets('Renders correctly', (WidgetTester tester) async {
       final names = ['Alice', 'Bob'];
