@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:secrete_friend_drawer/layout/colors.dart';
-import 'package:secrete_friend_drawer/layout/font_styles.dart';
 
 class SecondaryButtonWidget extends StatelessWidget {
   const SecondaryButtonWidget({
@@ -41,7 +40,10 @@ class SecondaryButtonWidget extends StatelessWidget {
         onPressed: onPressed,
         child: Text(
           title,
-          style: AppFontStyles.bodyBold,
+          style: const TextStyle(
+            color: AppColors.textColor,
+            fontSize: 16,
+          ),
         ),
       ),
     );

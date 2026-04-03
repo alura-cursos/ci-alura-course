@@ -43,11 +43,14 @@ class _DrawFormWidgetState extends State<DrawFormWidget> {
         },
         builder: (context, state) => FormHeaderWidget(
           children: [
-            Center(
+            const Center(
               child: Text(
                 'Quem vai tirar o papelzinho?',
-                style: AppFontStyles.h3SemiBold.copyWith(
-                  color: AppColors.primary,
+                style: TextStyle(
+                  color: AppColors.textColor,
+                  fontSize: 32,
+                  fontWeight: FontWeight.w600,
+                  fontFamily: 'Poppins',
                 ),
               ),
             ),
@@ -64,7 +67,12 @@ class _DrawFormWidgetState extends State<DrawFormWidget> {
             const SizedBox(height: 24),
             const Text(
               'Clique em em sortear para ver quem é seu amigo secreto!',
-              style: AppFontStyles.body,
+              style: TextStyle(
+                color: AppColors.textColor,
+                fontSize: 16,
+                fontWeight: FontWeight.w400,
+                fontFamily: 'Poppins',
+              ),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 24),
@@ -84,7 +92,10 @@ class _DrawFormWidgetState extends State<DrawFormWidget> {
               Center(
                 child: Text(
                   state.name,
-                  style: AppFontStyles.h3.copyWith(color: AppColors.secondary),
+                  style: const TextStyle(
+                    color: AppColors.textColor,
+                    fontSize: 32,
+                  ),
                 ),
               ),
             const SizedBox(height: 24),

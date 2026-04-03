@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:secrete_friend_drawer/layout/font_styles.dart';
 
 import '../layout/colors.dart';
 
@@ -56,7 +55,10 @@ class InputWidget extends StatelessWidget {
           focusedBorder: border,
           errorBorder: border,
           focusedErrorBorder: border,
-          labelStyle: AppFontStyles.body.copyWith(color: AppColors.black),
+          labelStyle: const TextStyle(
+            color: AppColors.textColor,
+            fontSize: 16,
+          ),
           floatingLabelBehavior: FloatingLabelBehavior.never,
           prefixIcon: prefix != null
               ? Padding(
@@ -66,7 +68,10 @@ class InputWidget extends StatelessWidget {
               : null,
           contentPadding:
               const EdgeInsets.symmetric(vertical: 8, horizontal: 32),
-          hintStyle: AppFontStyles.bodySmall.copyWith(color: AppColors.grey),
+          hintStyle: const TextStyle(
+            color: AppColors.grey,
+            fontSize: 16,
+          ),
           hintText: hintText,
         ),
       ),

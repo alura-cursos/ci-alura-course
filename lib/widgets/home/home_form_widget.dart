@@ -33,11 +33,13 @@ class _HomeFormWidgetState extends State<HomeFormWidget> {
         child: BlocBuilder<NamesToDrawCubit, List<String>>(
           builder: (context, state) => FormHeaderWidget(
             children: [
-              Center(
+              const Center(
                 child: Text(
                   'Vamos começar!',
-                  style: AppFontStyles.h3SemiBold.copyWith(
-                    color: AppColors.primary,
+                  style: TextStyle(
+                    color: AppColors.textColor,
+                    fontSize: 32,
+                    fontWeight: FontWeight.w600,
                   ),
                 ),
               ),
@@ -117,7 +119,10 @@ class _HomeFormWidgetState extends State<HomeFormWidget> {
         child: Text(
           names[index],
           textAlign: TextAlign.center,
-          style: AppFontStyles.body,
+          style: const TextStyle(
+            color: AppColors.textColor,
+            fontSize: 16,
+          ),
         ),
       ),
       separatorBuilder: (context, index) => const SizedBox(height: 8),
