@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:secrete_friend_drawer/layout/colors.dart';
-import 'package:secrete_friend_drawer/layout/font_styles.dart';
 
 class PrimaryButtonWidget extends StatelessWidget {
   const PrimaryButtonWidget({
@@ -53,8 +52,10 @@ class PrimaryButtonWidget extends StatelessWidget {
               child: Text(
                 title,
                 overflow: TextOverflow.ellipsis,
-                style:
-                    AppFontStyles.h3SemiBold.copyWith(color: AppColors.white),
+                style: const TextStyle(
+                  color: AppColors.textColor,
+                  fontSize: 16,
+                ),
               ),
             ),
           ],

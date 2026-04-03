@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:secrete_friend_drawer/layout/font_styles.dart';
 
 import '../layout/colors.dart';
 
@@ -33,7 +32,7 @@ class DropdownInputWidget extends StatelessWidget {
         ],
       ),
       child: DropdownButtonFormField<String>(
-        value: selectedOption, // Valor selecionado.
+        initialValue: selectedOption, // Valor selecionado.
         items: options.map((String option) {
           return DropdownMenuItem<String>(
             value: option,
@@ -41,7 +40,10 @@ class DropdownInputWidget extends StatelessWidget {
           );
         }).toList(),
         onChanged: onChanged,
-        style: AppFontStyles.body,
+        style: const TextStyle(
+          color: AppColors.textColor,
+          fontSize: 16,
+        ),
         decoration: InputDecoration(
           fillColor: Colors.white,
           filled: true,
@@ -52,11 +54,17 @@ class DropdownInputWidget extends StatelessWidget {
           focusedBorder: border,
           errorBorder: border,
           focusedErrorBorder: border,
-          labelStyle: AppFontStyles.body.copyWith(color: AppColors.black),
+          labelStyle: const TextStyle(
+            color: AppColors.textColor,
+            fontSize: 16,
+          ),
           floatingLabelBehavior: FloatingLabelBehavior.never,
           contentPadding:
               const EdgeInsets.symmetric(vertical: 8, horizontal: 32),
-          hintStyle: AppFontStyles.bodySmall.copyWith(color: AppColors.grey),
+          hintStyle: const TextStyle(
+            color: AppColors.grey,
+            fontSize: 16,
+          ),
         ),
       ),
     );
